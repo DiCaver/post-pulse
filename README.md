@@ -2,6 +2,8 @@
 
 For people who post on [daily.dev](https://daily.dev): how your recent posts did, what the comments say, and what still waits for your reply.
 
+**[Post Pulse on the daily.dev marketplace](https://daily.dev/marketplace/EQrUqH9Ll)**
+
 Run `/post-pulse` and your agent gives you:
 
 - **Scoreboard:** your posts from the last 30 or 90 days, with impressions, upvotes, comments, and upvotes per 1,000 impressions. That last number shows which posts people liked, not just which ones the feed showed most.

@@ -1,5 +1,7 @@
 # daily.dev marketplace submission draft
 
+Approved and live at https://daily.dev/marketplace/EQrUqH9Ll. Any edit to the live plugin goes back to review, but the current version stays live until the edit is approved.
+
 Paste these fields into the form at daily.dev/marketplace/submit. The "About" field must not contain links or images, or the form refuses the submission.
 
 ## Name
