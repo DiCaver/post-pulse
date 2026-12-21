@@ -1,0 +1,13 @@
+{
+  "name": "post-pulse",
+  "owner": {
+    "name": "Marko Zakrajšek"
+  },
+  "plugins": [
+    {
+      "name": "post-pulse",
+      "source": "./",
+      "description": "How your daily.dev posts did, what commenters said, and what still waits for your reply."
+    }
+  ]
+}
